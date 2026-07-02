@@ -3,87 +3,281 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fresh Fruits</title>
+    <title>FruitLand | Fresh & Healthy Fruits</title>
+
     <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/6d2ea823d0.js" crossorigin="anonymous"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-<header>
-    <nav>
-        <h2 class="logo">🍎 FruitLand</h2>
+<!-- ================= NAVBAR ================= -->
 
-        <ul class="nav-links">
-            <li><a href="#">Home</a></li>
-            <li><a href="#fruits">Fruits</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+<header>
+
+<nav>
+
+    <h2 class="logo">
+        🍎 FruitLand
+    </h2>
+
+    <!-- Search Bar -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search fruits...">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="#">Home</a></li>
+
+        <li><a href="#fruits">Fruits</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+    <div class="nav-icons">
 
         <button id="themeBtn">
-            <i class="fas fa-moon"></i>
+
+            <i class="fa-solid fa-moon"></i>
+
         </button>
-    </nav>
 
-    <div class="hero">
-        <div class="hero-text">
-            <h1>Fresh & Healthy Fruits</h1>
-            <p>
-                Taste nature's sweetness with our fresh collection of
-                organic fruits. Healthy, delicious and delivered with love.
-            </p>
+        <div class="menu-icon" id="menuIcon">
 
-            <button>Explore Fruits</button>
+            <i class="fa-solid fa-bars"></i>
+
         </div>
 
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800" alt="Fruits">
-        </div>
     </div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<div class="hero">
+
+    <div class="hero-text">
+
+        <h1>
+            Fresh Fruits Delivered Daily
+        </h1>
+
+        <p>
+
+            Discover delicious organic fruits packed with vitamins,
+            minerals and natural sweetness. Healthy eating starts here!
+
+        </p>
+
+        <button id="exploreBtn">
+
+            Explore Fruits
+
+        </button>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=900"
+            alt="Fresh Fruits">
+
+    </div>
+
+</div>
+
 </header>
+
+<!-- ================= FRUITS ================= -->
 
 <section id="fruits" class="cards">
 
-    <div class="card">
-        <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=600" alt="">
-        <h3>Apple</h3>
-        <p>Crisp, juicy and rich in vitamins.</p>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=500">
+<h3>Apple</h3>
+<p>Sweet, crunchy and full of fiber.</p>
+</div>
 
-    <div class="card">
-        <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=600" alt="">
-        <h3>Orange</h3>
-        <p>Loaded with Vitamin C for immunity.</p>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=500">
+<h3>Orange</h3>
+<p>Rich source of Vitamin C.</p>
+</div>
 
-    <div class="card">
-        <img src="https://images.unsplash.com/photo-1574226516831-e1dff420e37f?w=600" alt="">
-        <h3>Banana</h3>
-        <p>Natural energy packed with potassium.</p>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574226516831-e1dff420e37f?w=500">
+<h3>Banana</h3>
+<p>Energy boosting tropical fruit.</p>
+</div>
 
-    <div class="card">
-        <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=600" alt="">
-        <h3>Strawberry</h3>
-        <p>Sweet, juicy and full of antioxidants.</p>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=500">
+<h3>Strawberry</h3>
+<p>Sweet berries loaded with antioxidants.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=500">
+<h3>Mango</h3>
+<p>King of tropical fruits.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=500">
+<h3>Pineapple</h3>
+<p>Juicy and refreshing.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=500">
+<h3>Grapes</h3>
+<p>Healthy snack for everyone.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=500">
+<h3>Watermelon</h3>
+<p>Hydrating summer fruit.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603048719539-9ecb4b9b8d82?w=500">
+<h3>Kiwi</h3>
+<p>Vitamin-rich super fruit.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571575173700-afb9492e6a50?w=500">
+<h3>Pomegranate</h3>
+<p>Packed with antioxidants.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=500">
+<h3>Pear</h3>
+<p>Soft, sweet and nutritious.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603569283847-aa295f0d016a?w=500">
+<h3>Cherry</h3>
+<p>Small fruit with amazing taste.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?w=500">
+<h3>Peach</h3>
+<p>Juicy and delicious.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=500">
+<h3>Papaya</h3>
+<p>Improves digestion naturally.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=500">
+<h3>Lemon</h3>
+<p>Perfect for detox and freshness.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594282486552-05a3b6f1f1d8?w=500">
+<h3>Guava</h3>
+<p>Loaded with Vitamin C.</p>
+</div>
 
 </section>
+
+<!-- ================= ABOUT ================= -->
 
 <section class="about" id="about">
-    <h2>Why Choose Fresh Fruits?</h2>
 
-    <p>
-        Fruits are rich in nutrients, antioxidants and vitamins.
-        Eating fresh fruits daily helps improve your health,
-        strengthens immunity and keeps your body naturally energized.
-    </p>
+<h2>
+
+Why Eat Fresh Fruits?
+
+</h2>
+
+<p>
+
+Fresh fruits contain vitamins, minerals, fiber and antioxidants that
+help improve immunity, digestion and overall health.
+Enjoy nature's best gift every day.
+
+</p>
+
 </section>
 
-<footer id="contact">
-    <h3>FruitLand</h3>
-    <p>Eat Fresh • Stay Healthy</p>
-    <p>© 2026 FruitLand. All Rights Reserved.</p>
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+<h2>
+
+Contact Us
+
+</h2>
+
+<p>Email : info@fruitland.com</p>
+
+<p>Phone : +1 234 567 890</p>
+
+<p>Location : Fresh Fruit Market</p>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h3>
+
+FruitLand
+
+</h3>
+
+<p>
+
+Eat Healthy • Live Better
+
+</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+<p>
+
+© 2026 FruitLand. All Rights Reserved.
+
+</p>
+
 </footer>
 
 <script src="script.js"></script>
